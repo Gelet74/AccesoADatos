@@ -1,0 +1,15 @@
+1.- Insertar un nuevo maillot, el usuario introducirá los siguientes datos
+	codigo: RE
+	tipo: regularidad
+	color: azul
+	premio: 20000
+2.- Obtener el numero de la etapa , y el nombre del ciclista del ciclista cuyo
+   dorsal nos de el usuario
+3.- Obtener la ciudad de salida de las etapas que que han ganado ciclistas del
+    equipo que introducirá el usuario por teclado
+       select salida from ciclista c join etapa e on c.dorsal=e.dorsal where nomeq=?;
+4.- Obetener cuantas etapas tiene nuestra base de datos.
+5.- Mostrar un mensaje que diga si el ciclista con un dorsal que facilite el
+    usuario ha ganado o no alguna etapa
+6.- Realiza la inserción de un nuevo ciclista, pero comprobando que un equipo no
+    puede tener más de 15 ciclistas inscritos.
